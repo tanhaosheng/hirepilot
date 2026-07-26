@@ -1,0 +1,36 @@
+{
+  "articles": [
+    {
+      "id": "best-ai-resume-builders",
+      "file": "best-ai-resume-builders.html",
+      "title": "Best AI Resume Builders Compared — Which Actually Get Interviews? (2026)",
+      "description": "We tested 9 AI resume builders with real job applications in 2026. Compare Teal, Kickresume, Rezi, Resume.io, Jobscan and more.",
+      "category": "resume",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "best-ai-cover-letter-generators",
+      "file": "best-ai-cover-letter-generators.html",
+      "title": "Best AI Cover Letter Generators — Tailored, Not Cringey (2026)",
+      "description": "We tested 8 AI cover letter generators in 2026. Find tools that write tailored, recruiter-safe cover letters in minutes.",
+      "category": "cover-letter",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "ai-interview-prep-tools",
+      "file": "ai-interview-prep-tools.html",
+      "title": "Best AI Interview Prep & Mock Interview Tools (2026)",
+      "description": "We tested 8 AI interview prep tools — mock interviews, answer scoring, filler-word detection and real-panel simulators.",
+      "category": "interview",
+      "date": "2026-07-27"
+    },
+    {
+      "id": "best-ats-resume-scanners",
+      "file": "best-ats-resume-scanners.html",
+      "title": "Best ATS Resume Scanners — See Why the Bot Rejects You (2026)",
+      "description": "We tested 7 ATS resume scanners that show exactly why applicant-tracking systems reject your resume — and how to fix it.",
+      "category": "ats",
+      "date": "2026-07-27"
+    }
+  ]
+}
